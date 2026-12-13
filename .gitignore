@@ -1,0 +1,5 @@
+node_modules/
+.clasp.json
+.deployment-id
+.env
+.clasprc.json
